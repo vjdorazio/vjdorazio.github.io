@@ -9,9 +9,9 @@ profile:
   image: VitoDOrazio-wvu1.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>Depts. of Political Science and Data Science</p>
-    <p>Eberly College of Arts of Sciences</p>
-    <p>West Virginia University</p>
+    <p style="font-size: 12px;">Political Science and Data Science</p>
+    <p style="font-size: 12px;">Eberly College of Arts of Sciences</p>
+    <p style="font-size: 12px;">West Virginia University</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
