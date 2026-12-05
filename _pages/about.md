@@ -31,5 +31,5 @@ I am an Associate Professor of Political Science and Data Science at West Virgin
 
 My work is at the intersection of conflict studies, political methodology, and computational social science. I measure, model, and predict armed conflict along three lines of research: I develop and validate the ConfliBERT language models to measure political events, serve as a principal investigator on the Militarized Interstate Dispute (MID) project, and build interpretable, probabilistic models to forecast armed conflict. This research has been funded by DARPA and multiple NSF awards. Beyond conflict research, I am a Co-PI on an NEH-funded initiative to integrate AI literacy and humanities-based ethics across university curricula.
 
-[Curriculum Vitae](/assets/pdf/dorazio_cv_120226.pdf/)
+[Curriculum Vitae](https://vjdorazio.github.io/assets/pdf/dorazio_cv_120226.pdf)\
 [Google Scholar](https://scholar.google.com/citations?user=0W2nS7MAAAAJ)
