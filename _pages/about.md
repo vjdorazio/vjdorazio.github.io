@@ -9,8 +9,9 @@ profile:
   image: VitoDOrazio-wvu1.jpg
   image_circular: true # crops the image to make it circular
   more_info: >
-    <p>316 Woodburn Hall</p>
-    <p>Morgantown, WV 26506</p>
+    <p>Depts. of Political Science and Data Science</p>
+    <p>Eberly College of Arts of Sciences</p>
+    <p>West Virginia University</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
